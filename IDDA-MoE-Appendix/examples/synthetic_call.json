@@ -1,0 +1,56 @@
+{
+  "notice": "Synthetic illustration only; this is not a sample from the study corpus.",
+  "call_id": "SYNTHETIC_001",
+  "sections": [
+    {
+      "section_type": "prepared_remarks",
+      "speaker_role": "management",
+      "reference_context": null,
+      "current_text": "We now expect full-year revenue growth of 8--10%, up from our prior 5--7% range, supported by signed customer orders.",
+      "content_token_count": 16,
+      "aspect_annotation": {
+        "stance": 1.8,
+        "uncertainty": 0.1,
+        "credibility": 0.9,
+        "novelty": 0.85
+      }
+    },
+    {
+      "section_type": "analyst_questions",
+      "speaker_role": "analyst",
+      "reference_context": "Management raised its revenue-growth range and cited signed customer orders.",
+      "current_text": "Several suppliers have reported slower orders. Are you seeing cancellations, and should investors expect the full-year range to change?",
+      "content_token_count": 10,
+      "aspect_annotation": {
+        "stance": -1.0,
+        "uncertainty": 0.75,
+        "credibility": 0.85,
+        "novelty": 0.65
+      }
+    },
+    {
+      "section_type": "management_answers",
+      "speaker_role": "management",
+      "reference_context": "The analyst asked whether slower orders implied cancellations or a change in guidance.",
+      "current_text": "We have not seen meaningful cancellations. We are maintaining the 8--10% range, although visibility in smaller European markets remains lower than last quarter.",
+      "content_token_count": 14,
+      "aspect_annotation": {
+        "stance": 1.0,
+        "uncertainty": 0.45,
+        "credibility": 0.92,
+        "novelty": 0.55
+      }
+    }
+  ],
+  "human_call_label": 1,
+  "human_call_label_note": "Independent holistic Macro-Level label, not an aspect-regression target.",
+  "reference_aggregation": {
+    "information_density_weights": {
+      "prepared_remarks": 0.4,
+      "analyst_questions": 0.25,
+      "management_answers": 0.35
+    },
+    "continuous_call_score": 0.729,
+    "predicted_label": 1
+  }
+}

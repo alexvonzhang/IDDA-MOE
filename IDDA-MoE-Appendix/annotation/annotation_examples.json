@@ -1,0 +1,103 @@
+{
+  "description": "Synthetic cases illustrating the Micro-Level four-dimensional annotation. They are documentation examples rather than study samples. Brief justifications are not model targets.",
+  "examples": [
+    {
+      "id": "prepared_quantitative_guidance_increase",
+      "section_type": "Prepared Remarks",
+      "speaker_role": "Management",
+      "reference_context": "At the beginning of the call, management reiterated its earlier expectation of 5--7% full-year revenue growth. It also stated that delivery capacity would remain broadly unchanged through the second half.",
+      "current_text": "Based on the orders already signed and the capacity added at our second facility, we now expect full-year revenue growth of 8--10%. The additional production line entered service this month and is scheduled to support customer deliveries from the third quarter. We are therefore raising the range rather than merely shifting revenue between quarters.",
+      "annotation": {
+        "stance": 1.8,
+        "uncertainty": 0.1,
+        "credibility": 0.9,
+        "novelty": 0.85
+      },
+      "brief_justification": "The segment gives a strong positive revision with a numerical range, timing, and operational support. The explicit change from the preceding guidance supplies within-call novelty."
+    },
+    {
+      "id": "prepared_mixed_operating_outlook",
+      "section_type": "Prepared Remarks",
+      "speaker_role": "Management",
+      "reference_context": "Management had reported stable order volumes and indicated that pricing actions were offsetting part of the increase in input costs.",
+      "current_text": "Order intake remained above last year's level, and the backlog provides reasonable visibility into the next two quarters. However, freight and energy costs increased faster than our pricing adjustments, reducing the segment margin by approximately 120 basis points. We expect some recovery in the second half, although the timing will depend on contract renewals and commodity prices.",
+      "annotation": {
+        "stance": 0.3,
+        "uncertainty": 0.55,
+        "credibility": 0.85,
+        "novelty": 0.6
+      },
+      "brief_justification": "Positive demand and backlog evidence are offset by quantified margin pressure, leaving the net stance balanced. The forecast is conditional but remains credible because it includes measurements, timing, and causal detail."
+    },
+    {
+      "id": "analyst_evidence_based_downside_probe",
+      "section_type": "Analyst Questions",
+      "speaker_role": "Analyst",
+      "reference_context": "In Prepared Remarks, management described European demand as stable and maintained its full-year revenue range. No cancellation rate or regional order figure was provided.",
+      "current_text": "You characterized European demand as stable, but several distributors have reported slower industrial orders and longer customer approval cycles. Have cancellations increased since the end of the quarter, and how much of the maintained revenue range depends on orders that have not yet been confirmed? If those approvals move into next year, should we expect the lower end of guidance to become the more likely outcome?",
+      "annotation": {
+        "stance": -1.1,
+        "uncertainty": 0.65,
+        "credibility": 0.8,
+        "novelty": 0.65
+      },
+      "brief_justification": "The question embeds a specific downside hypothesis and identifies the missing evidence behind management's claim. Its uncertainty comes from unresolved cancellations and timing, not from the interrogative form alone."
+    },
+    {
+      "id": "management_quantified_direct_answer",
+      "section_type": "Management Answers",
+      "speaker_role": "Management",
+      "reference_context": "The analyst asked whether weaker European approvals were causing cancellations and whether unconfirmed orders placed the full-year revenue range at risk.",
+      "current_text": "We have not seen a material increase in cancellations: the rate was 2.3% this quarter compared with 2.1% in the prior quarter. Approximately 82% of the revenue required to reach the midpoint of guidance is covered by shipped products or signed orders, and the remaining exposure is concentrated in projects scheduled for the fourth quarter. Approval timing could move a small portion of revenue between quarters, but based on the current backlog we are maintaining the full-year range.",
+      "annotation": {
+        "stance": 1.15,
+        "uncertainty": 0.45,
+        "credibility": 0.95,
+        "novelty": 0.65
+      },
+      "brief_justification": "The answer is moderately positive and directly addresses the concern with cancellation rates, backlog coverage, and timing. Residual timing risk supports moderate uncertainty despite high credibility."
+    },
+    {
+      "id": "management_evasive_positive_answer",
+      "section_type": "Management Answers",
+      "speaker_role": "Management",
+      "reference_context": "The analyst asked management to quantify the expected margin impact of higher freight costs and to state whether the annual margin target would be revised.",
+      "current_text": "We continue to feel good about the direction of the business and the actions our teams are taking. There are several moving pieces, and it would not be appropriate to isolate any single item at this stage. We remain comfortable with the trajectory and will provide more detail when the environment becomes clearer.",
+      "annotation": {
+        "stance": 0.85,
+        "uncertainty": 0.85,
+        "credibility": 0.2,
+        "novelty": 0.2
+      },
+      "brief_justification": "The wording is positive, but it withholds the requested magnitude and target decision. The answer therefore combines positive stance with high uncertainty, low evidential support, and little new information."
+    },
+    {
+      "id": "management_negative_guidance_revision",
+      "section_type": "Management Answers",
+      "speaker_role": "Management",
+      "reference_context": "Earlier in the call, management stated that the prior operating-margin range of 16--18% remained achievable because procurement savings would offset cost inflation. The analyst then asked whether a newly announced plant interruption changed that assessment.",
+      "current_text": "The interruption lasted longer than we initially expected and reduced available production by roughly 6% for the quarter. Although the facility has resumed operations, expedited freight and restart costs will not be recovered this year. We are therefore lowering the full-year operating-margin range to 13--15% from 16--18% while leaving the revenue outlook unchanged.",
+      "annotation": {
+        "stance": -1.85,
+        "uncertainty": 0.2,
+        "credibility": 0.95,
+        "novelty": 0.9
+      },
+      "brief_justification": "The material downward revision produces a strongly negative stance. It is stated definitively and supported by quantified operational causes, so uncertainty is low while credibility and novelty are high."
+    },
+    {
+      "id": "management_balanced_answer_with_partial_update",
+      "section_type": "Management Answers",
+      "speaker_role": "Management",
+      "reference_context": "The analyst noted that unit demand had weakened for two consecutive months and asked why management had not reduced its annual volume target. Prepared Remarks had cited the existing backlog but had not quantified customer deferrals.",
+      "current_text": "You are right that near-term unit demand has softened, particularly among smaller customers. About 4% of scheduled third-quarter deliveries have moved into the fourth quarter, but we have not seen those orders cancelled, and larger customers continue to take product under their existing contracts. If the deferrals remain temporary, the backlog should allow us to meet the annual target; if they extend beyond October, the lower end of the range would be more realistic.",
+      "annotation": {
+        "stance": -0.25,
+        "uncertainty": 0.65,
+        "credibility": 0.9,
+        "novelty": 0.65
+      },
+      "brief_justification": "The answer acknowledges weakness but offsets it with backlog support, yielding a slightly negative, near-balanced stance. Quantification and explicit scenarios support credibility, while conditional outcomes raise uncertainty and add an incremental update."
+    }
+  ]
+}
